@@ -3,350 +3,269 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Timotey Lamotte — Portfolio cyber</title>
-<meta name="description" content="Portfolio de Timotey Lamotte, étudiant BTS SIO SISR en alternance, orienté cybersécurité : projets, compétences, parcours.">
+<title>Timotey Lamotte · Portfolio cybersécurité</title>
+<meta name="description" content="Portfolio de Timotey Lamotte, technicien réseaux et systèmes en alternance (BTS SIO SISR), à la recherche d'une alternance Bac+3 à Bac+5 en cybersécurité.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---deep:#00463c;--deep2:#003a32;--lime:#e6f5c8;--coral:#ff6f59;
---bg:light-dark(#ffffff,#0b1714);--alt:light-dark(#f3f7ef,#0f1f1b);
---ink:light-dark(#10201c,#e8f1ec);--mute:light-dark(#4b5e58,#9fb5ad);
---line:light-dark(#dbe5df,#20352f);--card:light-dark(#ffffff,#122520);--accent:light-dark(#00695a,#8fe0c4)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
+--bg:light-dark(#f4f4f0,#12181e);--band:light-dark(#e9eae4,#182029);
+--ink:light-dark(#16202a,#e6e9ec);--ink2:light-dark(#2c3742,#c8cfd6);--mute:light-dark(#4a5560,#a3adb7);
+--line:light-dark(#d3d6cf,#2c3640);--accent:light-dark(#a8380a,#f0a37e);
+--inv-bg:light-dark(#16202a,#0b1015);--inv-ink:#f4f4f0;--inv-mute:#b7bec6;--inv-accent:#f0a37e;
+--pad:clamp(16px,5vw,64px);--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
-h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}
-h3{font-size:20px}
-p{margin:0 0 12px}
-a{color:var(--accent)}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding:clamp(48px,6vw,96px) max(5vw,16px)}
-.alt{background:var(--alt)}
-.lead{color:var(--mute);max-width:62ch;font-size:17px}
-/* nav */
-nav{position:sticky;top:0;z-index:10;background:var(--deep2);color:#fff;padding:0 max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
-nav .logo{font:700 18px "Inter Tight",sans-serif;color:#fff;text-decoration:none;margin-right:auto}
-nav .logo span{color:var(--coral)}
-nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;overflow-x:auto}
-nav ul a{color:var(--lime);text-decoration:none;font-size:15px;padding:10px 12px;border-radius:8px;display:block;white-space:nowrap}
-nav ul a:hover,nav ul a:focus-visible{background:rgba(255,255,255,.1);outline:none}
-/* hero */
-.hero{background:var(--deep);color:#fff;padding:clamp(40px,6vw,88px) max(5vw,16px) clamp(48px,6vw,96px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center}
-.hero .tag{display:inline-block;background:rgba(230,245,200,.12);color:var(--lime);border:1px solid rgba(230,245,200,.3);border-radius:99px;padding:6px 14px;font-size:14px;margin-bottom:20px}
-.hero h1{font-size:clamp(40px,6vw,64px);margin-bottom:18px}
-.hero p{color:#d6ebe3;font-size:18px;max-width:52ch}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:16px;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
-.btn.main{background:var(--coral);color:#2a0d07}
-.btn.ghost{color:#fff;border:1.5px solid rgba(255,255,255,.45)}
-.facts{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:15px;color:var(--lime)}
-.facts b{color:#fff;font-weight:600}
-.fig{position:relative;aspect-ratio:6/5;width:100%}
-.fig svg{position:absolute;inset:0;width:100%;height:100%}
-/* about */
-.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
-.goal{background:var(--deep);color:#fff;border-radius:16px;padding:28px}
-.goal h3{color:var(--lime);margin-bottom:12px}
-.goal ul{margin:0;padding-left:20px}.goal li{margin:6px 0;color:#d6ebe3}
-/* skills */
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:32px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
-.card h3{margin-bottom:12px;display:flex;align-items:center;gap:10px}
-.card h3 svg{flex:none;color:var(--accent)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
-.chips li{font-size:14px;padding:5px 11px;border-radius:99px;background:var(--alt);border:1px solid var(--line)}
-/* projects */
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-.filters button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-.filters button[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
-.filters button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
-.proj{display:flex;flex-direction:column}
-.proj .meta{font-size:14px;color:var(--mute);margin-bottom:8px}
-.proj .status{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;margin-bottom:12px;background:light-dark(#e6f5c8,#1d3a2b);color:light-dark(#00463c,#cfeec0)}
-.proj .status.wip{background:light-dark(#ffe3dd,#3a1f1a);color:light-dark(#9a2a17,#ffb4a6)}
-.proj dl{margin:8px 0 16px;font-size:15px}
-.proj dt{font-weight:600;margin-top:10px}
-.proj dd{margin:2px 0 0;color:var(--mute)}
-.proj .chips{margin-top:auto}
-.proj .doc{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:16px;padding:0 18px;border-radius:10px;background:var(--deep);color:#fff;font-weight:600;text-decoration:none;align-self:flex-start}
-.proj .doc:hover{background:var(--deep2)}.proj .doc:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
-.note{font-size:14px;color:var(--mute);margin-top:16px}
-/* platforms */
-.plat{display:flex;gap:18px;align-items:flex-start}
-.plat .badge{flex:none;width:56px;height:56px;border-radius:12px;display:grid;place-items:center;font:700 18px "Inter Tight",sans-serif;color:#fff}
-.plat a{font-weight:600}
-/* timeline */
-.tl{list-style:none;margin:32px 0 0;padding:0;border-left:2px solid var(--line);max-width:780px}
-.tl li{position:relative;padding:0 0 32px 28px}
-.tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
-.tl li.next::before{border-color:var(--coral)}
-.tl .when{font-size:14px;font-weight:600;color:var(--accent);white-space:nowrap}
-.tl li.next .when{color:var(--coral)}
-.tl h3{margin:4px 0 6px}
-.tl p{color:var(--mute)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.15;text-wrap:balance}
+p{margin:0}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:8px;top:-60px;background:var(--ink);color:var(--bg);padding:10px 16px;z-index:20}
+.skip:focus{top:8px}
+.mono{font-family:var(--mono)}
+
+/* navigation */
+nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--ink);padding:0 var(--pad)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 24px;min-height:56px;font:14px var(--mono)}
+nav a{color:var(--ink);text-decoration:none;padding:12px 0;display:block}
+nav a:hover{text-decoration:underline}
+nav .home{font-weight:500;margin-right:auto}
+nav ul{display:flex;flex-wrap:wrap;gap:0 24px;list-style:none;margin:0;padding:0}
+nav li a{white-space:nowrap}
+
+/* en-tête */
+.hero{padding:clamp(48px,7vw,96px) var(--pad) 56px}
+.hero .wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end}
+.hero .intro{flex:999 1 520px}
+.kicker{font:14px var(--mono);color:var(--accent);margin-bottom:20px}
+.hero h1{font-size:clamp(44px,7vw,88px);line-height:.98;font-weight:700;letter-spacing:-.02em;margin-bottom:24px}
+.hero .intro p+p{margin-top:12px}
+.hero .intro p:not(.kicker){max-width:58ch;font-size:18px;color:var(--ink2)}
+.fiche{flex:1 1 300px}
+.fiche dl{margin:0;border-top:2px solid var(--ink);font-size:15px}
+.fiche dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.fiche dt{font-family:var(--mono);color:var(--mute)}
+.fiche dd{margin:0;text-align:right}
+.actions{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none}
+.btn:hover{color:var(--bg);background:var(--accent)}
+.actions a:not(.btn){font-weight:600;color:var(--ink);padding:10px 0}
+
+/* sections */
+.sec{padding:56px var(--pad);border-top:1px solid var(--ink)}
+.sec.band{background:var(--band)}
+.num{font:14px var(--mono);color:var(--accent);margin-bottom:8px}
+.sec h2{font-size:clamp(28px,3.4vw,36px);margin-bottom:8px}
+.lead{color:var(--mute);max-width:62ch;margin-bottom:40px}
+
+/* réalisations */
+.real{display:flex;flex-wrap:wrap;gap:16px 48px;padding:28px 0;border-top:1px solid var(--line)}
+.real:first-of-type{border-top:2px solid var(--ink)}
+.real:last-of-type{border-bottom:1px solid var(--line)}
+.real header{flex:1 1 280px}
+.real .meta{font:13px var(--mono);color:var(--mute);margin-bottom:6px}
+.real h3{font-size:24px;line-height:1.2}
+.real .cols{flex:2 1 480px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px 32px;font-size:15px}
+.real .cols h4{margin:0 0 4px;font-size:15px}
+.real .cols p{color:var(--ink2)}
+
+/* projets en cours */
+.t{width:100%;border-collapse:collapse;font-size:15px}
+.t th,.t td{border-bottom:1px solid var(--line);padding:14px 16px 14px 0;text-align:left;vertical-align:top}
+.t thead th{border-bottom:2px solid var(--ink);font:500 13px var(--mono)}
+.t tbody th{font-weight:600}
+.t tbody th span{display:block;font-weight:400;color:var(--ink2);margin-top:2px}
+.t td{color:var(--ink2)}
+.t td.none{color:var(--mute)}
+
+/* compétences */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:32px;font-size:15px}
+.skills div{border-top:2px solid var(--ink);padding-top:12px}
+.skills h3{font-size:17px;margin-bottom:8px}
+.skills p{color:var(--ink2)}
+
+/* parcours */
+.tl{list-style:none;margin:0;padding:0;max-width:820px}
+.tl li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 32px;padding:20px 0;border-top:1px solid var(--line)}
+.tl li:first-child{border-top:2px solid var(--ink)}
+.tl .when{font:14px var(--mono);color:var(--mute);padding-top:3px}
+.tl li.next .when{color:var(--accent)}
+.tl h3{font-size:19px;margin-bottom:4px}
+.tl p{color:var(--ink2)}
+
 /* contact */
-.contact{background:var(--deep);color:#fff}
-.contact .lead{color:#d6ebe3}
-.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:28px}
-.links a{display:flex;flex-direction:column;gap:2px;padding:18px 20px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none;min-height:44px}
-.links a:hover,.links a:focus-visible{background:rgba(255,255,255,.14);outline:none}
-.links small{color:var(--lime);font-size:14px}
-.links span{overflow-wrap:anywhere;font-weight:600}
-footer{background:var(--deep2);color:#9fc4b8;text-align:center;padding:24px 16px;font-size:14px}
-@media(max-width:860px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.fig{max-width:560px}}
-@media(max-width:600px){nav ul{width:100%;padding-bottom:8px}.hero h1{font-size:40px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-.pkt{animation:move 4s linear infinite}
-@keyframes move{from{offset-distance:0%}to{offset-distance:100%}}
+.contact{background:var(--inv-bg);color:var(--inv-ink);border-top:0}
+.contact .num{color:var(--inv-accent)}
+.contact .links{display:flex;flex-wrap:wrap;gap:4px 48px;font:16px var(--mono);margin-top:24px}
+.contact a{color:var(--inv-ink);padding:10px 0;display:inline-block;overflow-wrap:anywhere}
+.contact a:hover{color:var(--inv-accent)}
+.contact :focus-visible{outline-color:var(--inv-ink)}
+.contact .foot{margin-top:40px;font-size:14px;color:var(--inv-mute)}
+
+@media(max-width:700px){
+ nav ul{width:100%;gap:0 18px;padding-bottom:4px}
+ .t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .t tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+ .t th,.t td{display:block;border:0;padding:2px 0}
+ .t td::before{content:attr(data-label) " : ";font:13px var(--mono);color:var(--mute)}
+ .tl li{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
 
 <nav aria-label="Navigation principale">
   <div class="wrap">
-    <a class="logo" href="#top">Timotey<span>.</span>Lamotte</a>
+    <a class="home" href="#top">T. LAMOTTE / portfolio</a>
     <ul>
-      <li><a href="#profil">Profil</a></li>
-      <li><a href="#competences">Compétences</a></li>
-      <li><a href="#projets">Projets</a></li>
-      <li><a href="#plateformes">CTF</a></li>
-      <li><a href="#parcours">Parcours</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#realisations">01 Réalisations</a></li>
+      <li><a href="#en-cours">02 En cours</a></li>
+      <li><a href="#competences">03 Compétences</a></li>
+      <li><a href="#parcours">04 Parcours</a></li>
+      <li><a href="#contact">05 Contact</a></li>
     </ul>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
-    <div>
-      <span class="tag">Recherche une alternance Bac+5 cybersécurité · sept. 2027</span>
-      <h1>Timotey Lamotte</h1>
-      <p>Étudiant en BTS SIO option SISR et technicien réseaux &amp; systèmes en alternance. Je construis, j'administre et j'apprends à sécuriser des infrastructures — au travail comme sur mes labs perso.</p>
-      <div class="btns">
-        <a class="btn main" href="#projets">Voir mes projets</a>
-        <a class="btn ghost" href="#contact">Me contacter</a>
-      </div>
-      <div class="facts">
-        <span><b>Avignon (84)</b> · mobile Toulouse</span>
-        <span><b>Anglais</b> courant (C1)</span>
-        <span><b>Alternant</b> depuis 2025</span>
-      </div>
+    <div class="intro">
+      <p class="kicker">Recherche une alternance Bac+3 à Bac+5 en cybersécurité, septembre 2027</p>
+      <h1>Timotey<br>Lamotte</h1>
+      <p>Technicien réseaux et systèmes en alternance au service informatique de la Communauté de communes Vallée des Baux-Alpilles (CCVBA), en BTS SIO option SISR. J'y assure le support N1/N2, j'administre l'Active Directory et Microsoft 365, je maintiens le parc et le réseau et j'applique les mises à jour de sécurité.</p>
+      <p>Depuis 2020, je pratique la cybersécurité offensive sur TryHackMe et Root-Me pour comprendre comment les systèmes que j'administre peuvent être attaqués, et comment les protéger.</p>
     </div>
-    <div class="fig" role="img" aria-label="Schéma réseau : postes du LAN reliés à un pare-feu, lui-même relié à Internet et à une DMZ avec un serveur ; un paquet malveillant est bloqué par le pare-feu.">
-      <svg viewBox="0 0 600 500" aria-hidden="true">
-        <defs>
-          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b6b5d"/><stop offset="1" stop-color="#0d5246"/></linearGradient>
-          <linearGradient id="fw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a77"/><stop offset="1" stop-color="#e5523d"/></linearGradient>
-          <g id="pc"><rect x="-34" y="-26" width="68" height="44" rx="6" fill="url(#g1)" stroke="#e6f5c8" stroke-opacity=".5"/><rect x="-26" y="-19" width="52" height="30" rx="3" fill="#073a32"/><rect x="-12" y="18" width="24" height="10" fill="#0d5246"/><rect x="-22" y="27" width="44" height="5" rx="2" fill="#1b6b5d"/></g>
-          <g id="srv"><rect x="-36" y="-50" width="72" height="100" rx="8" fill="url(#g1)" stroke="#e6f5c8" stroke-opacity=".5"/><rect x="-26" y="-38" width="52" height="16" rx="3" fill="#073a32"/><rect x="-26" y="-14" width="52" height="16" rx="3" fill="#073a32"/><rect x="-26" y="10" width="52" height="16" rx="3" fill="#073a32"/><circle cx="18" cy="-30" r="3" fill="#b9f27a"/><circle cx="18" cy="-6" r="3" fill="#b9f27a"/><circle cx="18" cy="18" r="3" fill="#ff6f59"/></g>
-        </defs>
-        <!-- zones -->
-        <rect x="16" y="40" width="200" height="420" rx="18" fill="#003a32" stroke="#e6f5c8" stroke-opacity=".18" stroke-dasharray="6 6"/>
-        <text x="36" y="72" fill="#e6f5c8" font-family="Inter" font-size="15" font-weight="600">LAN · VLAN 10</text>
-        <rect x="400" y="250" width="184" height="210" rx="18" fill="#003a32" stroke="#e6f5c8" stroke-opacity=".18" stroke-dasharray="6 6"/>
-        <text x="420" y="282" fill="#e6f5c8" font-family="Inter" font-size="15" font-weight="600">DMZ</text>
-        <!-- liens -->
-        <g stroke="#e6f5c8" stroke-opacity=".45" stroke-width="2.5" fill="none">
-          <path id="l1" d="M150 140 H300 V250"/><path id="l2" d="M150 250 H300"/><path id="l3" d="M150 360 H300 V250"/>
-          <path id="l4" d="M300 250 H492 V330"/><path id="l5" d="M492 60 V140 H300 V250"/>
-        </g>
-        <!-- internet -->
-        <g transform="translate(492 70)"><ellipse cx="0" cy="0" rx="74" ry="40" fill="#0d5246" stroke="#e6f5c8" stroke-opacity=".5"/><text x="0" y="6" text-anchor="middle" fill="#fff" font-family="Inter" font-size="16" font-weight="600">Internet</text></g>
-        <!-- postes -->
-        <use href="#pc" x="100" y="140"/><use href="#pc" x="100" y="250"/><use href="#pc" x="100" y="360"/>
-        <!-- pare-feu -->
-        <g transform="translate(300 250)">
-          <rect x="-48" y="-40" width="96" height="80" rx="12" fill="url(#fw)"/>
-          <g stroke="#2a0d07" stroke-opacity=".35" stroke-width="3"><path d="M-48 -13 H48 M-48 13 H48 M-16 -40 V-13 M16 -13 V13 M-16 13 V40"/></g>
-          <text x="0" y="64" text-anchor="middle" fill="#fff" font-family="Inter" font-size="15" font-weight="600">Pare-feu</text>
-        </g>
-        <!-- serveur DMZ -->
-        <use href="#srv" x="492" y="380"/>
-        <!-- paquets -->
-        <circle class="pkt" r="7" fill="#b9f27a" style="offset-path:path('M150 140 H300 V250 H492 V330')"/>
-        <circle class="pkt" r="7" fill="#b9f27a" style="offset-path:path('M150 360 H300 V250 H492 V330');animation-delay:-2s"/>
-        <circle class="pkt" r="7" fill="#ff6f59" style="offset-path:path('M492 110 V140 H300 V200');animation-duration:2.6s"/>
-        <g transform="translate(330 186)"><rect x="0" y="-16" width="96" height="30" rx="8" fill="#2a0d07" fill-opacity=".85"/><text x="48" y="4" text-anchor="middle" fill="#ffb4a6" font-family="Inter" font-size="14" font-weight="600">DROP ✕</text></g>
-      </svg>
+    <div class="fiche">
+      <dl>
+        <div><dt>Poste actuel</dt><dd>Alternant, CCVBA (13)</dd></div>
+        <div><dt>Formation</dt><dd>BTS SIO SISR, 2025-2027</dd></div>
+        <div><dt>Basé à</dt><dd>Avignon (84), mobile Toulouse</dd></div>
+        <div><dt>Anglais</dt><dd>Courant (C1)</dd></div>
+      </dl>
+      <div class="actions">
+        <a class="btn" href="#contact">Me contacter</a>
+        <a href="#realisations">Voir les réalisations</a>
+      </div>
     </div>
   </div>
 </header>
 
-<section class="band" id="profil">
-  <div class="wrap two">
-    <div>
-      <h2>Le réseau d'abord, la sécurité ensuite — et toujours les deux.</h2>
-      <p class="lead">Après un Bac S option Sciences de l'ingénieur, j'ai choisi l'alternance pour apprendre sur le terrain. Au service informatique de la Communauté de communes Vallée des Baux-Alpilles (CCVBA), j'assure le support N1/N2, j'administre l'Active Directory et Microsoft 365, je maintiens le parc et le réseau, et j'applique les mises à jour de sécurité.</p>
-      <p class="lead">Depuis 2020, je pratique la cybersécurité offensive sur TryHackMe et Root-Me pour comprendre comment les systèmes que j'administre peuvent être attaqués — et comment les protéger.</p>
-    </div>
-    <aside class="goal">
-      <h3>Ce que je recherche</h3>
-      <ul>
-        <li>Une alternance en Bac+5 cybersécurité à partir de septembre 2027</li>
-        <li>Idéalement à Toulouse, dans l'aéronautique ou la défense</li>
-        <li>Des missions concrètes : durcissement, SOC, gestion des vulnérabilités</li>
-      </ul>
-    </aside>
+<main id="contenu">
+
+<section class="sec" id="realisations" aria-labelledby="h-real">
+  <div class="wrap">
+    <p class="num">01</p>
+    <h2 id="h-real">Réalisations terminées</h2>
+    <p class="lead">Trois projets livrés, en alternance et en formation.</p>
+
+    <article class="real">
+      <header>
+        <p class="meta">CCVBA · 2025-2026 · Déployé</p>
+        <h3>Base de connaissances du service informatique</h3>
+      </header>
+      <div class="cols">
+        <div><h4>Contexte</h4><p>Les procédures du service étaient dispersées et difficiles à retrouver.</p></div>
+        <div><h4>Ce que j'ai fait</h4><p>Mise en place d'Obsidian comme outil partagé pour centraliser les fiches de procédure et l'information du service.</p></div>
+        <div><h4>Ce que j'en retiens</h4><p>Documenter, c'est aussi sécuriser : une procédure écrite réduit les erreurs et facilite la reprise d'activité.</p></div>
+      </div>
+    </article>
+
+    <article class="real">
+      <header>
+        <p class="meta">CCVBA · 2025-2026 · Réalisé</p>
+        <h3>Formation KeePass pour les agents</h3>
+      </header>
+      <div class="cols">
+        <div><h4>Contexte</h4><p>Mots de passe réutilisés ou notés sur papier, un risque classique en collectivité.</p></div>
+        <div><h4>Ce que j'ai fait</h4><p>Conception et animation d'une formation à l'usage de KeePass pour les agents de la collectivité.</p></div>
+        <div><h4>Ce que j'en retiens</h4><p>Adapter un discours technique à un public non technique.</p></div>
+      </div>
+    </article>
+
+    <article class="real">
+      <header>
+        <p class="meta">BTS SIO · 2026 · Réalisé</p>
+        <h3>SISR Assistance, application de ticketing</h3>
+      </header>
+      <div class="cols">
+        <div><h4>Contexte</h4><p>Projet noté : une application web de gestion de demandes d'assistance.</p></div>
+        <div><h4>Ce que j'ai fait</h4><p>Développement d'un site PHP avec base MariaDB : authentification, gestion des tickets et des utilisateurs.</p></div>
+        <div><h4>Ce que j'en retiens</h4><p>Requêtes préparées contre l'injection SQL, hachage des mots de passe, contrôle des accès par rôle.</p></div>
+      </div>
+    </article>
   </div>
 </section>
 
-<section class="band alt" id="competences">
+<section class="sec band" id="en-cours" aria-labelledby="h-cours">
   <div class="wrap">
-    <h2>Compétences</h2>
+    <p class="num">02</p>
+    <h2 id="h-cours">En cours : homelab et projets perso</h2>
+    <p class="lead">Projets commencés en 2026. Chaque dépôt se remplit au fur et à mesure du travail.</p>
+    <table class="t">
+      <thead><tr><th scope="col" style="width:46%">Projet</th><th scope="col" style="width:30%">Outils</th><th scope="col" style="width:24%">Dépôt</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Durcissement d'un Active Directory<span>Audit PingCastle, corrections par GPO, nouvel audit.</span></th><td data-label="Outils">PingCastle, GPO, LAPS</td><td data-label="Dépôt"><a href="https://github.com/Psithroz/ad-hardening-lab">ad-hardening-lab</a></td></tr>
+        <tr><th scope="row">Lab d'attaque Active Directory<span>Attaques sur un domaine vulnérable, puis contre-mesures.</span></th><td data-label="Outils">GOAD, BloodHound, Impacket</td><td data-label="Dépôt"><a href="https://github.com/Psithroz/ad-hardening-lab">ad-hardening-lab</a></td></tr>
+        <tr><th scope="row">Durcissement d'un serveur Linux<span>Debian sécurisé, score Lynis avant et après.</span></th><td data-label="Outils">SSH, fail2ban, nftables, auditd, Lynis</td><td data-label="Dépôt"><a href="https://github.com/Psithroz/linux-hardening-lab">linux-hardening-lab</a></td></tr>
+        <tr><th scope="row">Accès distant par VPN WireGuard<span>Accès au lab sans exposer ses services.</span></th><td data-label="Outils">WireGuard, pare-feu</td><td data-label="Dépôt"><a href="https://github.com/Psithroz/wireguard-vpn">wireguard-vpn</a></td></tr>
+        <tr><th scope="row">Write-ups de CTF<span>Démarche de résolution des salles TryHackMe terminées.</span></th><td data-label="Outils">TryHackMe, Linux, Windows</td><td data-label="Dépôt"><a href="https://github.com/Psithroz/ctf-writeups">ctf-writeups</a></td></tr>
+        <tr><th scope="row">Scanner réseau en Python<span>Recoder les fonctions de base de Nmap, utilisé sur mon lab.</span></th><td data-label="Outils">Python, sockets</td><td data-label="Dépôt"><a href="https://github.com/Psithroz/python-port-scanner">python-port-scanner</a></td></tr>
+        <tr><th scope="row">Scripts PowerShell d'audit AD<span>Comptes inactifs, mots de passe sans expiration, groupes sensibles.</span></th><td data-label="Outils">PowerShell</td><td data-label="Dépôt"><a href="https://github.com/Psithroz/ps-ad-audit">ps-ad-audit</a></td></tr>
+        <tr><th scope="row">Application Android tout-en-un<span>Tâches, devoirs, habitudes et sport dans une seule appli.</span></th><td data-label="Outils">Android Studio</td><td data-label="Dépôt" class="none">Pas encore publié</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec" id="competences" aria-labelledby="h-comp">
+  <div class="wrap">
+    <p class="num">03</p>
+    <h2 id="h-comp">Compétences</h2>
     <p class="lead">Ce que j'utilise en entreprise, en cours et dans mes labs.</p>
-    <div class="grid" id="skills"></div>
-  </div>
-</section>
-
-<section class="band" id="projets">
-  <div class="wrap">
-    <h2>Projets</h2>
-    <p class="lead">Réalisations en alternance, projets de formation et projets perso. Chaque fiche décrit le contexte, ce que j'ai fait et ce que j'en retire.</p>
-    <div class="filters" role="group" aria-label="Filtrer les projets" id="filters"></div>
-    <div class="grid" id="projects"></div>
-  </div>
-</section>
-
-<section class="band alt" id="plateformes">
-  <div class="wrap">
-    <h2>Entraînement CTF</h2>
-    <p class="lead">Je pratique la cybersécurité sur TryHackMe et Root-Me.</p>
-    <div class="grid">
-      <div class="card plat">
-        <div class="badge" style="background:#c11111">THM</div>
-        <div><h3>TryHackMe</h3><p>Je fais régulièrement des salles sur TryHackMe.</p><a href="https://tryhackme.com/p/timolamotte">Voir mon profil →</a></div>
-      </div>
-      <div class="card plat">
-        <div class="badge" style="background:#1f2a44">RM</div>
-        <div><h3>Root-Me</h3><p>Je fais régulièrement des challenges sur Root-Me.</p><a href="https://www.root-me.org/Horuz?lang=fr">Voir mon profil →</a></div>
-      </div>
+    <div class="skills">
+      <div><h3>Systèmes</h3><p>Windows, Linux, Active Directory, GPO, Microsoft 365, support N1/N2</p></div>
+      <div><h3>Réseaux</h3><p>TCP/IP, switchs, bornes Wi-Fi, inventaire du parc, virtualisation, Wireshark</p></div>
+      <div><h3>Sécurité</h3><p>Nmap, Burp Suite, Metasploit, John the Ripper, OWASP Top 10, veille CVE, KeePass</p></div>
+      <div><h3>Développement</h3><p>PHP, MariaDB / SQL, HTML / CSS, Android Studio</p></div>
+      <div><h3>Entraînement</h3><p>Salles <a href="https://tryhackme.com/p/timolamotte">TryHackMe</a> et challenges <a href="https://www.root-me.org/Horuz?lang=fr">Root-Me</a>, depuis 2020</p></div>
     </div>
   </div>
 </section>
 
-<section class="band" id="parcours">
+<section class="sec band" id="parcours" aria-labelledby="h-parc">
   <div class="wrap">
-    <h2>Parcours</h2>
+    <p class="num">04</p>
+    <h2 id="h-parc">Parcours</h2>
+    <p class="lead">Ce que je recherche et d'où je viens.</p>
     <ol class="tl">
-      <li class="next"><span class="when">Sept. 2027 →</span><h3>Bac+5 cybersécurité en alternance</h3><p>Objectif : une formation d'ingénieur ou un mastère spécialisé en sécurité des systèmes d'information.</p></li>
-      <li><span class="when">2025 – 2027</span><h3>BTS SIO option SISR — CCI Vaucluse</h3><p>En alternance comme technicien systèmes et réseaux à la Communauté de communes Vallée des Baux-Alpilles (13).</p></li>
-      <li><span class="when">Lycée</span><h3>Baccalauréat S, option Sciences de l'ingénieur</h3><p>Lycée Philippe de Girard, Avignon.</p></li>
+      <li class="next"><span class="when">Sept. 2027</span><div><h3>Alternance Bac+3 à Bac+5 en cybersécurité</h3><p>Idéalement à Toulouse, dans l'aéronautique ou la défense. Missions visées : durcissement, SOC, gestion des vulnérabilités.</p></div></li>
+      <li><span class="when">2025-2027</span><div><h3>BTS SIO option SISR, CCI Vaucluse</h3><p>En alternance comme technicien systèmes et réseaux à la CCVBA (13).</p></div></li>
+      <li><span class="when">Lycée</span><div><h3>Baccalauréat S, option Sciences de l'ingénieur</h3><p>Lycée Philippe de Girard, Avignon.</p></div></li>
     </ol>
   </div>
 </section>
 
-<section class="band contact" id="contact">
+</main>
+
+<footer class="sec contact" id="contact" aria-labelledby="h-contact">
   <div class="wrap">
-    <h2>Me contacter</h2>
-    <p class="lead">Une offre d'alternance, une question sur un projet ? Je réponds rapidement.</p>
+    <p class="num">05</p>
+    <h2 id="h-contact">Contact</h2>
     <div class="links">
-      <a href="mailto:timoteylamotte@gmail.com"><small>E-mail</small><span>timoteylamotte@gmail.com</span></a>
-      <a href="https://www.linkedin.com/in/timotey-lamotte-6b41a22ba/"><small>LinkedIn</small><span>linkedin.com/in/timotey-lamotte</span></a>
-      <a href="https://github.com/Psithroz"><small>GitHub</small><span>github.com/Psithroz</span></a>
+      <a href="mailto:timoteylamotte@gmail.com">timoteylamotte@gmail.com</a>
+      <a href="https://www.linkedin.com/in/timotey-lamotte-6b41a22ba/">LinkedIn</a>
+      <a href="https://github.com/Psithroz">github.com/Psithroz</a>
     </div>
+    <p class="foot">© <span id="y">2026</span> Timotey Lamotte · Site statique, sans cookies ni traceurs.</p>
   </div>
-</section>
+</footer>
 
-<footer>© <span id="y">2026</span> Timotey Lamotte · Site statique, sans cookies ni traceurs.</footer>
-
-<script>
-{
-const ico={
-net:'<path d="M12 3v6M5 15v-3h14v3M5 15a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm14 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM12 9a2 2 0 1 0 0-4" />',
-sys:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
-sec:'<path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/>',
-dev:'<path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>'};
-const svg=k=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ico[k]}</svg>`;
-const skills=[
- {k:'net',t:'Réseaux & infrastructure',items:['TCP/IP','Switchs','Bornes Wi-Fi','Inventaire du parc','Virtualisation','Wireshark']},
- {k:'sys',t:'Systèmes',items:['Windows','Linux','Active Directory','GPO','Microsoft 365','Support N1/N2']},
- {k:'sec',t:'Cybersécurité',items:['Nmap','Burp Suite','Metasploit','John the Ripper','OWASP Top 10','Veille CVE','KeePass']},
- {k:'dev',t:'Développement',items:['PHP','MariaDB / SQL','HTML / CSS','Android Studio','Obsidian']}];
-document.getElementById('skills').innerHTML=skills.map(s=>`<div class="card"><h3>${svg(s.k)}${s.t}</h3><ul class="chips">${s.items.map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('');
-
-const projects=[
- {cat:'Alternance',t:'Base de connaissances du service informatique',when:'CCVBA · 2025-2026',status:'Déployé',
-  ctx:'Les procédures du service étaient dispersées et difficiles à retrouver.',
-  did:'Mise en place d\'Obsidian comme outil partagé pour centraliser les fiches de procédure et l\'information du service.',
-  learn:'Documenter, c\'est aussi sécuriser : une procédure écrite réduit les erreurs et facilite la reprise d\'activité.',
-  tags:['Obsidian','Documentation','ITSM']},
- {cat:'Alternance',t:'Formation KeePass pour les agents',when:'CCVBA · 2025-2026',status:'Réalisé',
-  ctx:'Mots de passe réutilisés ou notés sur papier : un risque classique en collectivité.',
-  did:'Conception et animation d\'une formation à l\'usage de KeePass pour les agents de la collectivité.',
-  learn:'Adapter un discours technique à un public non technique — le facteur humain est la première ligne de défense.',
-  tags:['KeePass','Sensibilisation','Hygiène numérique']},
- {cat:'Formation',t:'SISR Assistance — application de ticketing',when:'BTS SIO · 2026',status:'Réalisé',
-  ctx:'Projet noté : une application web de gestion de demandes d\'assistance.',
-  did:'Développement d\'un site PHP avec base MariaDB : authentification, gestion des tickets et des utilisateurs.',
-  learn:'Requêtes préparées contre l\'injection SQL, hachage des mots de passe, contrôle des accès par rôle.',
-  tags:['PHP','MariaDB','Sécurité web']},
- {cat:'Défense',t:'Durcissement d\'un Active Directory',doc:'https://github.com/Psithroz/ad-hardening-lab',when:'Homelab · 2026-2027',status:'En cours',wip:true,
-  ctx:'Mesurer et réduire la surface d\'attaque d\'un domaine Windows proche de celui d\'une collectivité.',
-  did:'Domaine de test, audit avec PingCastle, corrections par GPO (LAPS, désactivation de LLMNR et NTLMv1, séparation des comptes d\'administration), puis nouvel audit.',
-  learn:'Un rapport avant/après chiffré, dans le prolongement de mon administration AD en alternance.',
-  tags:['Active Directory','GPO','PingCastle','LAPS']},
- {cat:'Offensif',t:'Lab d\'attaque Active Directory',doc:'https://github.com/Psithroz/ad-hardening-lab',when:'Homelab · 2026-2027',status:'En cours',wip:true,
-  ctx:'Comprendre comment un attaquant compromet un domaine, pour mieux le défendre.',
-  did:'Domaine volontairement vulnérable (GOAD), cartographie avec BloodHound, Kerberoasting, AS-REP roasting, mouvements latéraux, puis contre-mesures pour chaque attaque.',
-  learn:'Relier chaque technique d\'attaque à sa détection et à sa correction côté défense.',
-  tags:['GOAD','BloodHound','Kerberos','Impacket']},
- {cat:'Défense',t:'Durcissement d\'un serveur Linux',doc:'https://github.com/Psithroz/linux-hardening-lab',when:'Homelab · 2026-2027',status:'En cours',wip:true,
-  ctx:'Sécuriser un serveur Debian exposé selon les bonnes pratiques.',
-  did:'SSH par clés uniquement, fail2ban, pare-feu nftables, mises à jour automatiques, journalisation avec auditd ; score Lynis mesuré avant et après.',
-  learn:'Une démarche de durcissement reproductible et documentée, avec un résultat mesurable.',
-  tags:['Debian','SSH','fail2ban','nftables','Lynis']},
- {cat:'Défense',t:'Accès distant sécurisé par VPN WireGuard',doc:'https://github.com/Psithroz/wireguard-vpn',when:'Homelab · 2026-2027',status:'En cours',wip:true,
-  ctx:'Accéder à mon lab depuis l\'extérieur sans exposer ses services sur Internet.',
-  did:'Serveur WireGuard, gestion des clés par client, règles de pare-feu limitant l\'accès aux seuls réseaux du lab, configuration documentée.',
-  learn:'Comprendre le chiffrement, l\'authentification par clés et le filtrage d\'un accès distant.',
-  tags:['WireGuard','VPN','Pare-feu']},
- {cat:'Offensif',t:'Write-ups de CTF',doc:'https://github.com/Psithroz/ctf-writeups',when:'TryHackMe · GitHub',status:'En cours',wip:true,
-  ctx:'Rédiger la démarche de résolution des salles TryHackMe terminées.',
-  did:'Pour chaque salle : reconnaissance, énumération, exploitation, élévation de privilèges, et contre-mesures pour chaque faille, publiés sur GitHub.',
-  learn:'Écrire oblige à comprendre chaque étape plutôt qu\'à suivre une solution.',
-  tags:['CTF','Pentest','Linux','Windows']},
- {cat:'Scripts',t:'Scanner réseau en Python',doc:'https://github.com/Psithroz/python-port-scanner',when:'Projet perso · 2026-2027',status:'En cours',wip:true,
-  ctx:'Comprendre ce que fait Nmap en recodant ses fonctions de base.',
-  did:'Découverte des hôtes, scan de ports TCP en parallèle, récupération des bannières de services, export des résultats en CSV et JSON. Utilisé uniquement sur mon lab.',
-  learn:'Les sockets, le multithreading et le fonctionnement des protocoles réseau.',
-  tags:['Python','Sockets','Réseau']},
- {cat:'Scripts',t:'Scripts PowerShell d\'audit AD',doc:'https://github.com/Psithroz/ps-ad-audit',when:'Projet perso · 2026-2027',status:'En cours',wip:true,
-  ctx:'Repérer rapidement les comptes et droits à risque dans un domaine.',
-  did:'Scripts listant les comptes inactifs, les mots de passe qui n\'expirent jamais et les membres des groupes sensibles, avec un rapport HTML/CSV.',
-  learn:'Automatiser l\'audit et l\'administration Windows avec PowerShell.',
-  tags:['PowerShell','Active Directory','Automatisation']},
- {cat:'Développement',t:'Application Android tout-en-un',when:'Projet perso · 2026',status:'En cours',wip:true,
-  ctx:'Regrouper dans une seule appli mes tâches, devoirs, habitudes et séances de sport.',
-  did:'Développement d\'une application Android avec Android Studio.',
-  learn:'Concevoir une appli de bout en bout, du besoin à l\'interface et au stockage des données.',
-  tags:['Android Studio','Mobile']}
-];
-
-const cats=['Tous',...new Set(projects.map(p=>p.cat))];
-const f=document.getElementById('filters'),g=document.getElementById('projects');
-const render=c=>{g.innerHTML=projects.filter(p=>c==='Tous'||p.cat===c).map(p=>`
-<article class="card proj">
- <div class="meta">${p.cat} · ${p.when}</div>
- <h3>${p.t}</h3>
- <dl><dt>${p.wip?'Objectif':'Contexte'}</dt><dd>${p.ctx}</dd><dt>${p.wip?'Démarche':'Ce que j\'ai fait'}</dt><dd>${p.did}</dd><dt>${p.wip?'Ce que je vise':'Ce que j\'en retiens'}</dt><dd>${p.learn}</dd></dl>
- <div><span class="status${p.wip?' wip':''}">${p.status}</span></div>
- <ul class="chips">${p.tags.map(t=>`<li>${t}</li>`).join('')}</ul>
- ${p.doc?`<a class="doc" href="${p.doc}" target="_blank" rel="noopener">Documentation →</a>`:''}
-</article>`).join('');
- f.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===c));};
-f.innerHTML=cats.map(c=>`<button type="button" data-c="${c}">${c}</button>`).join('');
-f.addEventListener('click',e=>{const b=e.target.closest('button');if(b)render(b.dataset.c);});
-render('Tous');
-document.getElementById('y').textContent=new Date().getFullYear();
-}
-</script>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 </body>
 </html>
