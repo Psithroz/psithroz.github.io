@@ -9,11 +9,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: sobre, technique, confiant — un dossier de candidature qu'on lit en 30 secondes
-   IDEA: un schéma réseau d'infrastructure, comme ceux qu'on dessine en BTS SISR
-   PICTURE: topologie LAN → pare-feu → DMZ, paquets qui circulent, un paquet bloqué
-   COLOUR and TYPE: vert profond #00463c, blanc, lime-blanc #e6f5c8, corail #ff6f59 ; Inter Tight + Inter
-   LAYOUT: héros plein écran vert, puis bandes blanches : profil, compétences, projets, plateformes, parcours, contact */
 :root{color-scheme:light dark;
 --deep:#00463c;--deep2:#003a32;--lime:#e6f5c8;--coral:#ff6f59;
 --bg:light-dark(#ffffff,#0b1714);--alt:light-dark(#f3f7ef,#0f1f1b);
@@ -303,7 +298,7 @@ const projects=[
   did:'Domaine volontairement vulnérable (GOAD), cartographie avec BloodHound, Kerberoasting, AS-REP roasting, mouvements latéraux, puis contre-mesures pour chaque attaque.',
   learn:'Relier chaque technique d\'attaque à sa détection et à sa correction côté défense.',
   tags:['GOAD','BloodHound','Kerberos','Impacket']},
- {cat:'Défense',t:'Durcissement d\'un serveur Linux',doc:'https://github.com/Psithroz/linux-hardening',when:'Homelab · 2026-2027',status:'En cours',wip:true,
+ {cat:'Défense',t:'Durcissement d\'un serveur Linux',doc:'https://github.com/Psithroz/linux-hardening-lab',when:'Homelab · 2026-2027',status:'En cours',wip:true,
   ctx:'Sécuriser un serveur Debian exposé selon les bonnes pratiques.',
   did:'SSH par clés uniquement, fail2ban, pare-feu nftables, mises à jour automatiques, journalisation avec auditd ; score Lynis mesuré avant et après.',
   learn:'Une démarche de durcissement reproductible et documentée, avec un résultat mesurable.',
